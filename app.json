@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Payroll CA",
+    "slug": "payroll-ca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050D1A",
+    "splash": {
+      "backgroundColor": "#050D1A",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#050D1A"
+      },
+      "package": "com.payrollca.calculator",
+      "permissions": [],
+      "versionCode": 1
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.payrollca.calculator"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
